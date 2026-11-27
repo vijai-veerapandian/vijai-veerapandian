@@ -93,7 +93,7 @@ Other then that, I'm a curious, nature loving, cares for humanity through techno
 ## 🏠 Home MiniLab v8 as of 2026
 
 <p align="center">
-  <img src="./images/minilab-v8.1.jpg" width="600"/>
+  <img src="./images/miniLab-v8.5.jpg" width="600"/>
 </p>
 
 I maintain a compact yet powerful homelab environment where I experiment with 
