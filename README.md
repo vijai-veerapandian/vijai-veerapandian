@@ -101,13 +101,18 @@ cloud-native technologies, Kubernetes, automation, GitOps, and infrastructure de
 
 ### 🔧 Hardware Stack
 
-- 🧩 **3 × Lenovo laptops** running **Proxmox VE** — one with 32 GB RAM / 1 TB SSD,
-  two with 16 GB RAM (512 GB & 256 GB SSD) — repurposed as always-on cluster nodes
-  (`pve-01`, `pve-02`, `pve-03`)
-- 🖥️ **HP EliteDesk** — 16 GB RAM / 256 GB SSD — additional **Proxmox VE** host
-- 🛡️ **BosGame E5 Plus** (AMD Ryzen 3 5400U · 8 GB RAM / 256 GB SSD · dual 2.5 GbE) **OPNsense** — firewall, routing, DHCP & DNS
-- 🌐 **Local networking** An Ethernet Switch for physical network connectivity
-- ☸️🐳 **Docker & Kubernetes** clusters for CI/CD, GitOps, and monitoring labs
+A compact, always-on 1L mini-PC stack running **bare-metal Kubernetes** (no hypervisor) behind a dedicated firewall.
+
+- 🧠 **2 × Lenovo ThinkCentre Tiny (M700)** — 32 GB RAM / 256 GB SSD each — bare-metal Kubernetes
+  **control plane** nodes (`control-plane-01`, `control-plane-02`)
+- ⚙️ **HP EliteDesk Mini** — 16 GB RAM / 256 GB SSD — bare-metal Kubernetes **data plane / worker**
+  node (`data-plane-01`)
+- 🛡️ **BosGame E5 Plus** (AMD Ryzen 3 5400U · 8 GB RAM / 256 GB SSD · dual 2.5 GbE) running **OPNsense**:
+  firewall, routing, DHCP & DNS
+- 🌐 **Unmanaged Gigabit Ethernet switch** for the cluster's physical network
+- ☸️🐳 **Kubernetes & Docker** workloads for CI/CD, GitOps (FluxCD + ArgoCD), and monitoring labs
+
+> 🔋 Low power, near-silent and stackable: the whole lab fits on a desk corner (plant included 🪴).
 
 
 ### 🏠 What I Run in My Homelab
