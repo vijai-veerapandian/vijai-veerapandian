@@ -146,7 +146,7 @@ A compact, always-on 1L mini-PC stack running **bare-metal Kubernetes** (no hype
 - Microservice applications and Cloudflare
 - Proxmox virtualization workloads ( Not currently)
 
-> Me: A Homelab tinkerer
+> me: A Homelab tinkerer
 
 ---
 
