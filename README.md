@@ -196,25 +196,29 @@ A compact, always-on 1L mini-PC stack running **bare-metal Kubernetes** (no hype
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img 
-    src="https://stats-github-readme.vercel.app/api?username=vijai-veerapandian&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" 
+  <img
+    src="https://YOUR-INSTANCE.vercel.app/api?username=vijai-veerapandian&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=86400"
     height="170"
+    alt="GitHub Stats"
   />
-  <img 
-    src="https://stats-github-readme.vercel.app/api/top-langs/?username=vijai-veerapandian&layout=compact&theme=tokyonight&hide_border=true" 
+  <img
+    src="https://YOUR-INSTANCE.vercel.app/api/top-langs/?username=vijai-veerapandian&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=86400"
     height="170"
+    alt="Top Languages"
   />
 </p>
 
 <p align="center">
-  <img 
-    src="https://github-readme-activity-graph.vercel.app/graph?username=vijai-veerapandian&theme=tokyo-night&hide_border=true" 
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=vijai-veerapandian&theme=tokyo-night&hide_border=true&area=true"
+    alt="Contribution Graph"
   />
 </p>
 
 <p align="center">
-  <img 
-    src="https://komarev.com/ghpvc/?username=vijai-veerapandian&color=blue&style=flat-square"
+  <img
+    src="https://komarev.com/ghpvc/?username=vijai-veerapandian&color=blue&style=flat-square&label=Profile+Views"
+    alt="Profile Views"
   />
 </p>
 
