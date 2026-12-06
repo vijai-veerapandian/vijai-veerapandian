@@ -204,8 +204,8 @@ A compact, always-on 1L mini-PC stack running **bare-metal Kubernetes** (no hype
 
 <p align="center">
   <img
-    src="https://ghchart.rshah.org/326CE5/vijai-veerapandian"
-    alt="Contribution Chart"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=vijai-veerapandian&theme=tokyo-night&hide_border=true&area=true"
+    alt="Contribution Graph"
     width="100%"
   />
 </p>
