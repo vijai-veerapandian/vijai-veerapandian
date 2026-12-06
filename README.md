@@ -197,21 +197,16 @@ A compact, always-on 1L mini-PC stack running **bare-metal Kubernetes** (no hype
 
 <p align="center">
   <img
-    src="https://YOUR-INSTANCE.vercel.app/api?username=vijai-veerapandian&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=86400"
-    height="170"
-    alt="GitHub Stats"
-  />
-  <img
-    src="https://YOUR-INSTANCE.vercel.app/api/top-langs/?username=vijai-veerapandian&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=86400"
-    height="170"
-    alt="Top Languages"
+    src="https://streak-stats.demolab.com/?user=vijai-veerapandian&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
   />
 </p>
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=vijai-veerapandian&theme=tokyo-night&hide_border=true&area=true"
-    alt="Contribution Graph"
+    src="https://ghchart.rshah.org/326CE5/vijai-veerapandian"
+    alt="Contribution Chart"
+    width="100%"
   />
 </p>
 
