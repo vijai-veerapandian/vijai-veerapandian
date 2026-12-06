@@ -80,13 +80,33 @@ Other then that, I'm a curious, nature loving, cares for humanity through techno
 </p>
 
 ### 📚 Currently Learning & Certifying
+
+
 <p>
+  <!-- AWS Cloud Practitioner Badge -->
+  <img src="https://img.shields.io/badge/AWS_Cloud_Practitioner_(CLF--C02)-FF9900?style=flat" alt="AWS Cloud Practitioner" height="18"/>
+  &nbsp;
+  <!-- AWS CloudOps Engineer Associate Badge -->
+  <img src="https://img.shields.io/badge/AWS_CloudOps_Engineer_Associate_(SOA--C03)-FF9900?style=flat" alt="AWS CloudOps Engineer Associate" height="18"/>
+  &nbsp;
+  <!-- Terraform Associate Badge -->
+  <img src="https://img.shields.io/badge/HashiCorp_Terraform_Associate-7B42BC?logo=terraform&logoColor=white&style=flat" alt="HashiCorp Terraform Associate" height="18"/>
+  &nbsp;
   <!-- CKAD Badge -->
   <img src="https://img.shields.io/badge/Certified_Kubernetes_Application_Developer_(CKAD)-326CE5?logo=kubernetes&logoColor=white&style=flat" alt="CKAD" height="18"/>
   &nbsp;
   <!-- CKS Badge -->
   <img src="https://img.shields.io/badge/Certified_Kubernetes_Security_Specialist_(CKS)-326CE5?logo=kubernetes&logoColor=white&style=flat" alt="CKS" height="18"/>
 </p>
+
+**Certification plan: December 2026** (renewing AWS after my expired Solutions Architect – Associate)
+- [ ] AWS Certified Cloud Practitioner (CLF-C02)
+- [ ] AWS Certified CloudOps Engineer – Associate (SOA-C03)
+- [ ] HashiCorp Certified: Terraform Associate
+
+**Up next**
+- [ ] Certified Kubernetes Application Developer (CKAD)
+- [ ] Certified Kubernetes Security Specialist (CKS)
 
 ---
 
@@ -124,9 +144,9 @@ A compact, always-on 1L mini-PC stack running **bare-metal Kubernetes** (no hype
 - OPNsense firewall and Tailscale
 - Infrastructure-as-Code testing (Terraform + Ansible)
 - Microservice applications and Cloudflare
-- Proxmox virtualization workloads
+- Proxmox virtualization workloads ( Not currently)
 
-> My homelab is where ideas are tested before scaling into Cloud.
+> Me: A Homelab tinkerer
 
 ---
 
