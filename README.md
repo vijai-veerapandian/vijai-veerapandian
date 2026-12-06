@@ -197,7 +197,7 @@ A compact, always-on 1L mini-PC stack running **bare-metal Kubernetes** (no hype
 
 <p align="center">
   <img
-    src="https://github-stats-extended.vercel.app/api?username=vijai-veerapandian&show_icons=true&theme=tokyonight&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api?username=vijai-veerapandian&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true"
     height="170"
     alt="GitHub Stats"
   />
