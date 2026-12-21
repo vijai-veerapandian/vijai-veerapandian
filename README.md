@@ -10,7 +10,7 @@ I'm a DevOps/SRE Engineer and a Portfolio thinker, Passionate about Technology a
 
 Other then that, I'm a curious, nature loving, cares for humanity through technology individual. I like collaborating, listening to clients, teams concerns/problems to understand their perspective and set objectives/goals with time and work towards achieving the same. During free time, I like to play Chess via Chess.com with others, Reading books, into my Homelab, spending time with Community and traveling if possible.
 
-Added to that also, doing part-time in Macewen Gas station, Bank St, Ottawa.
+Added to that also, doing part-time in Macewen Gas station, Bank St, Ottawa, Canada.
 
 ---
 
